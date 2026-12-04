@@ -1,30 +1,30 @@
 [
   {
     "id": "1",
-    "name": "Morning Blend Coffee",
+    "name": "Latte",
     "category": "Coffee",
-    "description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
-    "price": 15.5,
-    "image": "/images/products/product-1.svg",
-    "alt": "Placeholder image for Morning Blend Coffee"
+    "description": "Smooth espresso with steamed milk.",
+    "price": 3.50,
+    "image": "/images/latte.jpg",
+    "alt": "Freshly prepared latte in a ceramic cup"
   },
   {
     "id": "2",
-    "name": "Dark Roast Espresso",
+    "name": "Cappuccino",
     "category": "Coffee",
-    "description": "Bold and rich, roasted for espresso machines and moka pots. 250g whole beans.",
-    "price": 13.95,
-    "image": "/images/products/product-2.svg",
-    "alt": "Placeholder image for Dark Roast Espresso"
+    "description": "Rich espresso topped with creamy milk foam.",
+    "price": 3.80,
+    "image": "/images/cappucino.jpg",
+    "alt": "Freshly prepared cappucino in a ceramic cup"
   },
   {
     "id": "3",
-    "name": "Decaf Colombian",
+    "name": "Mocha",
     "category": "Coffee",
-    "description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
-    "price": 11.0,
-    "image": "/images/products/product-3.svg",
-    "alt": "Placeholder image for Decaf Colombian"
+    "description": "Espresso blended with chocolate and steamed milk",
+    "price": 4.00,
+    "image": "/images/mocha.jpg",
+    "alt": "Freshly prepared mocha in a ceramic cup"
   },
   {
     "id": "4",

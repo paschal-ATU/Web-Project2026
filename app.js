@@ -48,8 +48,10 @@ app.get('/', (req, res) => {
   state={home:true}
   // set specifics for <head>
   head={title: "Home - Week 1"}
+  //check the first 3 products to display on home page
+  console.log(products.slice(0, 3))
   // pass object to to render in "index"
-  res.render('index', {state, head});
+  res.render('index', {state, head, products: products.slice(0, 3)});
   // send this to terminal where node app is running
   console.log('home')
 

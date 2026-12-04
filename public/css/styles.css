@@ -1,9 +1,16 @@
 html,
 body {
-    width: 90%;
-    margin: 0 auto;
+    width: 100%;
+    margin: 0;
     padding: 0px;
     box-sizing: border-box;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
 }
 
 nav ul {
@@ -44,6 +51,116 @@ p {
     border-radius: 8px;
 
 }
+header {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #F5EBE0;
+    padding: 15px;
+    border-radius: 10px;
+  
+
+}
+
+.hero {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 150px;
+    text-align: center;
+    margin-left: 80px;
+   
+}
+
+.hero-text .btn {
+    display: inline-block;
+    background-color: rgb(165, 87, 31);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.hero img{
+    max-width: 100%;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.hero-text p{
+    flex: 1;
+    color: #5a3f33;
+    font-size: 18px;
+
+}
+.hero-text h1 {
+    font-size: 35px;
+    margin-bottom: 1rem;
+    color: #915210;
+}
+
+.hero-text .btn:hover {
+    background-color: #5a3f33;
+}
+
+/* Footer styles */
+footer {
+  background-color: #8d5f09;
+  text-align: center;
+  padding: 7px;
+  
+}
+
+footer p {
+  color: white;
+  margin: 0;
+}
+
+.about h2 {
+  gap: 30px;
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  color:rgb(165, 87, 31);
+  justify-content: center;
+  
+}
+
+
+.Specials-grid {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+}
+
+
+.Specials-item {
+    width: 30%;
+    text-align: center;
+}
+
+.Specials-item img {
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 13px;
+    margin-top: 10px;
+}
+
+.Specials-item h3 {
+    margin-top: 10px;
+    color: rgb(165, 87, 31);
+}
+
+.Specials-item p {
+    color: #5a3f33;
+    font-size: 16px;
+}
+
+
+
 
 
 

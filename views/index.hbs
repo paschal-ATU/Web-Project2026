@@ -1,4 +1,30 @@
 <main>
-    <h1>Home Page</h1>
-    <p>Welcome to the home page of our application!</p>
+   <section class="hero">
+    <img src="/images/coffee.jpg" alt="Freshly brewed coffee" width="450px" height="300px">
+
+<div class="hero-text">
+    <h1>Great Coffee, Great Experience</h1>
+    <p>Enjoy freshly brewed coffee </p>
+    <a href="/shop" class="btn">Order Now</a>
+</div>
+</section>
+
+<section class="about">
+    <h2>Our specials</h2>
+    
+    <div class="Specials-grid">
+     
+     {{#each products}}
+        <article class="Specials-item">
+            <img src="{{this.image}}" alt="{{this.name}}">
+            <h3>{{this.name}}</h3>
+            <p>{{this.description}}</p>
+            <p>Price: {{euro this.price}}</p>
+            <button data-add-to-cart="{{this.id}}" class="add-to-cart">Add to Cart</button>
+        </article>
+     {{/each}}
+    </div>
+</section>
+
 </main>
+
