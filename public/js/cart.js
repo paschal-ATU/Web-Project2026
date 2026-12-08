@@ -192,3 +192,34 @@ updateCartCount();
 if (document.getElementById('cart-items')) {
   renderCart();
 }
+
+async function renderCheckout() {
+
+    const container = document.getElementById('checkout-items');
+    const cart = getCart();
+
+    const response = await fetch('/api/products');
+    const products = await response.json();
+
+    let rows = '';
+    let total = 0;
+
+    cart.forEach((item) => {
+        const product = products.find((p) => p.id === item.id);
+
+        if (product) {
+            rows += `<p>${product.name} x ${item.qty}
+                     - ${euro(product.price * item.qty)}</p>`;
+
+            total += product.price * item.qty;
+        }
+    });
+
+    container.innerHTML = rows || '<p>Your cart is empty.</p>';
+
+    document.getElementById('checkout-total').textContent = euro(total);
+}
+
+if (document.getElementById('checkout-items')) {
+    renderCheckout();
+}

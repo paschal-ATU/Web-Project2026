@@ -1,20 +1,50 @@
-<header>
-     <div class="logo">
-          <a href="/"><img src="/images/logo.png" alt="The coffee house" width="200"></a>
-     </div>
+<header class="navbar navbar-expand-md">
 
-          
-<nav>
-     <ul>
-          <li ><a  class='{{#if state.home}}active{{/if}}' href='/'>Home</a></li>     
-          <li><a class='{{#if state.shop}}active{{/if}}' href='/shop'>Shop</a></li>
-          <li><a class='{{#if state.contact}}active{{/if}}' href='/contact'>Contact</a></li>
-          {{!-- cart.js puts the number of items into data-cart-count --}}
-          <li><a class='{{#if state.cart}}active{{/if}}' href='/cart'>Cart (<span data-cart-count>0</span>)</a></li>
-          <li><a class='{{#if state.checkout}}active{{/if}}' href='/checkout'>Checkout</a></li>
+    <div class="logo">
+        <a href="/">
+            <img src="/images/logo.png" alt="The Coffee House" width="200">
+        </a>
+    </div>
 
-     </ul>
-</nav>
+    <!-- NEW: Hamburger button -->
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+        <span class="navbar-toggler-icon"></span>
+
+    </button>
+
+    <!-- UPDATED: Collapsible navigation -->
+    <nav class="collapse navbar-collapse" id="mainNav">
+
+        <ul class="navbar-nav ms-auto">
+
+            <li>
+                <a href="/" class="{{#if state.home}}active{{/if}}">Home</a>
+            </li>
+
+            <li>
+                <a href="/shop" class="{{#if state.shop}}active{{/if}}">Shop</a>
+            </li>
+
+            <li>
+                <a href="/contact" class="{{#if state.contact}}active{{/if}}">Contact</a>
+            </li>
+
+            <li>
+                <a href="/cart" class="{{#if state.cart}}active{{/if}}">
+                    Cart (<span data-cart-count>0</span>)
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
 </header>
 
 

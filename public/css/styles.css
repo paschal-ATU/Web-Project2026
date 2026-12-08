@@ -261,6 +261,48 @@ footer p {
     font-family: 'Arial', sans-serif;
 }
 
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        margin-left: 0;
+    }
+
+    .hero img {
+        width: 100%;
+        height: auto;
+    }
+
+    .Specials-grid {
+        flex-direction: column;
+    }
+
+    .Specials-item {
+        width: 100%;
+    }
+
+    .about-hero {
+        flex-direction: column;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-section {
+        width: 100% !important;
+    }
+}
+
 
 
 

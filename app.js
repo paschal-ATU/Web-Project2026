@@ -60,8 +60,8 @@ app.get('/', (req, res) => {
 
 // contact route
 app.get('/contact', (req, res) => {
-    state={contact : true}
-    head={title:"Contact - Week 1"}
+    const state={contact : true}
+   const head={title:"Contact - Week 1"}
     res.render('contact', { state, head});
     console.log('contact')
   });
@@ -112,6 +112,10 @@ app.get('/checkout', (req, res) => {
   const state = { cart: true };
   const head = { title: 'Checkout' };
   res.render('checkout', { state, head });
+});
+
+app.post('/checkout', (req, res) => {
+    res.send('Thank you for your order!');
 });
 
 
