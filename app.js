@@ -40,6 +40,7 @@ app.set('views',  'views');
 // where to find static files - css, images, js
 
 app.use(express.static('public'));
+app.use(express.urlencoded({ extended: true }));
 
 // home page or home route
 app.get('/', (req, res) => {
@@ -64,6 +65,11 @@ app.get('/contact', (req, res) => {
     res.render('contact', { state, head});
     console.log('contact')
   });
+
+  app.post('/contact', (req, res) => {
+    console.log(req.body);
+    res.send('Thank you for your message!');
+});
 
 
 // shop route - lists every product

@@ -1,7 +1,59 @@
 <main>
-    <h1>Contact</h1>
-    <p>This is content on the contact page. 
-        This will be replaced with your own content when you create your contact page.
+    <h1 class="text-center mb-4">Check Out</h1>
 
-        </p>
+    <section class="contact-section border rounded-3 p-4 shadow w-50 mx-auto bg-warning-subtle">
+
+       <form>
+
+            <div class="contact-info mb-3">
+                <h2>Customer Details </h2>
+
+                <label for="name" class="form-label">Full Name:</label>
+                <input type="text" class="form-control" id="name" name="name" required>
+            </div>
+
+            <div class="contact-info mb-3">
+                <label for="email" class="form-label">Email:</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+
+            <div class="contact-form mb-3">
+             <label for="phone" class="form-label">Phone Number:</label>
+             <input type="tel" class="form-control" id="phone" name="phone" required>
+            </div>
+
+            <div class="contact-form mb-3">
+             <label for="Address" class="form-label">Delivery Address:</label>
+             <input type="text" class="form-control" id="Address" name="Address" required>
+            </div>
+
+            <div class="contact-form mb-3">
+             <label for="City" class="form-label">Town/City:</label>
+             <input type="text" class="form-control" id="City" name="City" required>
+            </div>
+
+            <div class="contact-form mb-3">
+             <label for="Eircode" class="form-label">Eircode:</label>
+             <input type="text" class="form-control" id="Eircode" name="Eircode" required>
+            </div>
+
+            <div class="order-summary border rounded-3 p-3 mt-4">
+
+    <h2>Order Summary</h2>
+
+    <div id="checkout-items"></div>
+
+    <hr>
+
+    <h3>Total: <span id="checkout-total">€0.00</span></h3>
+
+</div>
+
+            <button type="submit" class="btn btn-primary w-100 mt-3">
+                place order
+            </button>
+
+        </form>
+
+    </section>
 </main>
