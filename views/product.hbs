@@ -3,11 +3,24 @@
 
   <article>
     <img src="{{product.image}}" alt="{{product.alt}}" width="400">
-    <h1>{{product.name}}</h1>
-    <p>Category: {{product.category}}</p>
+
+    <div class="product-name">
+      <h1>{{product.name}}</h1>
+      </div>
+   
+    <div class="product-category">
+      <p>: {{product.category}}</p>
+      </div>
     <p>{{product.description}}</p>
+
+    <div class="product-price"> 
     <p>Price: {{euro product.price}}</p>
-    <button type="button" data-add-to-cart="{{product.id}}">Add to cart</button>
+    </div>
+
+    <div class="add-to-cart">
+      <button type="button" data-add-to-cart="{{product.id}}">Add to cart</button>
+    </div>
+    
     <p data-cart-message aria-live="polite"></p>
   </article>
 </main>

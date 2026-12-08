@@ -15,34 +15,34 @@
     "description": "Rich espresso topped with creamy milk foam.",
     "price": 3.80,
     "image": "/images/cappucino.jpg",
-    "alt": "Freshly prepared cappucino in a ceramic cup"
+    "alt": "Freshly prepared cappuccino in a ceramic cup"
   },
   {
     "id": "3",
     "name": "Mocha",
     "category": "Coffee",
-    "description": "Espresso blended with chocolate and steamed milk",
+    "description": "Espresso blended with chocolate and steamed milk.",
     "price": 4.00,
     "image": "/images/mocha.jpg",
-    "alt": "Freshly prepared mocha in a ceramic cup"
+    "alt": "Freshly prepared mocha with chocolate topping"
   },
   {
     "id": "4",
     "name": "Ethiopian Single Origin",
     "category": "Coffee",
     "description": "Light roast with bright citrus and floral notes. 250g whole beans.",
-    "price": 15.5,
-    "image": "/images/products/product-4.svg",
-    "alt": "Placeholder image for Ethiopian Single Origin"
+    "price": 15.50,
+    "image": "/images/ethiopian-coffee.jpg",
+    "alt": "Bag of Ethiopian roasted coffee beans"
   },
   {
     "id": "5",
     "name": "Ceramic Pour-Over",
     "category": "Brewing",
     "description": "Hand-glazed dripper that brews one perfect cup at a time.",
-    "price": 24.0,
-    "image": "/images/products/product-5.svg",
-    "alt": "Placeholder image for Ceramic Pour-Over"
+    "price": 24.00,
+    "image": "/images/ceramic-pour-over.jpg",
+    "alt": "Brown and cream ceramic coffee dripper"
   },
   {
     "id": "6",
@@ -50,45 +50,43 @@
     "category": "Brewing",
     "description": "Classic 8-cup French press with a stainless steel filter.",
     "price": 29.99,
-    "image": "/images/products/product-6.svg",
-    "alt": "Placeholder image for Glass Cafetière"
+    "image": "/images/glass-cafetiere.jpg",
+    "alt": "Glass French press filled with coffee"
   },
   {
     "id": "7",
     "name": "Hand Coffee Grinder",
     "category": "Brewing",
     "description": "Adjustable ceramic burrs for anything from espresso to cold brew.",
-    "price": 39.0,
-    "image": "/images/products/product-7.svg",
-    "alt": "Placeholder image for Hand Coffee Grinder"
+    "price": 39.00,
+    "image": "/images/coffee-grinder.jpg",
+    "alt": "Manual coffee bean grinder"
   },
   {
     "id": "8",
     "name": "Gooseneck Kettle",
     "category": "Brewing",
     "description": "1 litre stovetop kettle with a slim spout for precise pouring.",
-    "price": 34.5,
-    "image": "/images/products/product-8.svg",
-    "alt": "Placeholder image for Gooseneck Kettle"
+    "price": 34.50,
+    "image": "/images/gooseneck-kettle.jpg",
+    "alt": "Coffee brewing kettle with a curved spout"
   },
   {
     "id": "9",
     "name": "Travel Mug",
     "category": "Accessories",
     "description": "Double-walled, leak-proof and keeps coffee hot for 6 hours.",
-    "price": 18.5,
-    "image": "/images/products/product-9.svg",
-    "alt": "Placeholder image for Travel Mug"
+    "price": 18.50,
+    "image": "/images/travel-mug.jpg",
+    "alt": "Reusable insulated coffee travel mug"
   },
   {
-
     "id": "10",
     "name": "Coffee Scoop",
     "category": "Accessories",
     "description": "Stainless steel scoop with a built-in bag clip.",
     "price": 7.99,
-    "image": "/images/products/product-10.svg",
-    "alt": "Placeholder image for Coffee Scoop"
+    "image": "/images/coffee-scoop.jpg",
+    "alt": "Stainless steel coffee measuring scoop"
   }
-
 ]

@@ -35,7 +35,53 @@ nav ul li a:hover {
 }
 
 p {
-    color: blue;
+    color: rgb(0, 0, 0);
+}
+
+.product-price p {
+    color: SaddleBrown;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.add-to-cart button {
+    background-color: rgb(165, 87, 31);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.add-to-cart button:hover {
+    background-color: #3b2c25;
+}
+
+.product-category p{
+    color: SaddleBrown;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.product-category h2{
+    color: SaddleBrown;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.product-name h1{
+    color: SaddleBrown;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.product-name h2{
+    color: SaddleBrown;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
 }
 .product-grid {
     display: grid;
@@ -47,10 +93,25 @@ p {
     border: 1px solid #ccc;
     padding: 1rem;
     text-align: center;
-    background-color: #8f72f7;
+   background-color: #F5EBE0;
     border-radius: 8px;
 
 }
+
+.card img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.product-grid.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
 header {
 
     display: flex;

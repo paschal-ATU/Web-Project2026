@@ -5,13 +5,27 @@
   <div class="product-grid">
     {{#each products}}
     <article class="card">
-      <img src="{{image}}" alt="{{alt}}" width="300">
-      <h2>{{name}}</h2>
-      <p>Product ID: {{id}}</p>
+      <img src="{{image}}" alt="{{alt}}">
+
+
+      <div class="product-name">
+        <h2>{{name}}</h2>
+      </div>
+
+      <p>{{description}}</p>
+
+<div class="product-category">
       <h2>{{category}}</h2>
+</div>
 {{!-- note euro is a helper function that formats the price as a euro currency string --}}
+
+<div class="product-price"> 
       <p>Price: {{euro price}}</p>
+</div>
+
+<div class="add-to-cart">
       <button type="button" data-add-to-cart="{{id}}">Add to cart</button>
+</div>
 
 
       More info: <a href="/product/{{id}}">View product</a>
