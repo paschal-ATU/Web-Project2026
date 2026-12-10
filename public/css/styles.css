@@ -245,13 +245,70 @@ footer p {
     margin-bottom: 20px;
     color: rgb(133, 72, 29);
     font-weight: bold;
-    font-size: 35px;
+    font-size: 70px;
+    font-family: 'tahoma', sans-serif;
 }
 
 .contact-heading {
     color: SaddleBrown;
     font-size: 35px;
     font-weight: bold;
+}
+
+.contact-btn-primary {
+    display: inline-block;
+    background-color: rgb(165, 87, 31);
+    color: white;
+    padding: 12px 50px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.contact-btn-primary:hover {
+    background-color: rgb(129, 73, 33);
+    color: white;
+}
+
+.checkout-btn-primary{
+    display: inline-block;
+    background-color: rgb(165, 87, 31);
+    color: white;
+    padding: 12px 50px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.checkout-btn-primary:hover {
+    background-color: rgb(129, 73, 33);
+    color: white;
+}
+
+.login-btn{
+    display: inline-block;
+    background-color: rgb(165, 87, 31);
+    color: white;
+    padding: 12px 50px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.login-btn:hover {
+    background-color: rgb(129, 73, 33);
+    color: white;
+}
+
+.register-btn{
+    display: inline-block;
+    background-color: rgb(165, 87, 31);
+    color: white;
+    padding: 12px 50px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.register-btn:hover {
+    background-color: rgb(129, 73, 33);
+    color: white;
 }
 
 
