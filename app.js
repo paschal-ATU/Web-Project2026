@@ -127,7 +127,22 @@ app.get('/api/products', (req, res) => {
   res.json(products);
 });
 
+app.get('/login', (req, res) => {
+    const state = { login: true };
+    const head = { title: 'Login' };
+    res.render('login', { state, head });
+});
 
+app.get('/register', (req, res) => {
+    const state = { register: true };
+    const head = { title: 'Register' };
+    res.render('register', { state, head });
+});
+
+app.use((req, res) => {
+    const head = { title: 'Page Not Found' };
+    res.status(404).render('404', { head });
+});
 
 // Start the server
 // this code will give an error if the port is already in use,

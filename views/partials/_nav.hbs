@@ -1,4 +1,4 @@
-<header class="navbar navbar-expand-md">
+<header class="navbar navbar-expand-md bg-warning-subtle shadow-sm rounded-3 px-4 py-3 mb-4">
 
     <div class="logo">
         <a href="/">
@@ -18,37 +18,52 @@
 
     </button>
 
-    <!-- UPDATED: Collapsible navigation -->
+    
     <nav class="collapse navbar-collapse" id="mainNav">
 
-        <ul class="navbar-nav ms-auto">
+        <ul class="navbar-nav ms-auto gap-3 align-items-md-center">
 
-            <li>
-                <a href="/" class="{{#if state.home}}active{{/if}}">Home</a>
-            </li>
-
-            <li>
-                <a href="/shop" class="{{#if state.shop}}active{{/if}}">Shop</a>
-            </li>
-
-            <li>
-                <a href="/contact" class="{{#if state.contact}}active{{/if}}">Contact</a>
-            </li>
-
-             <li>
-                <a href="/checkout" class="{{#if state.checkout}}active{{/if}}">Checkout</a>
-            </li>
-
-            <li>
-    <a href="/login">Login</a>
+    <li class="nav-item">
+    <a href="/" class="nav-link fw-semibold rounded-2 {{#if state.home}}active{{/if}}">
+        Home
+    </a>
     </li>
+            <li class="nav-item">
+                <a href="/shop" class="nav-link fw-semibold rounded-2 {{#if state.shop}}active{{/if}}">Shop</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="/contact" class="nav-link fw-semibold rounded-2 {{#if state.contact}}active{{/if}}">Contact</a>
+            </li>
+
+             <li class="nav-item">
+                <a href="/checkout" class="nav-link fw-semibold rounded-2 {{#if state.checkout}}active{{/if}}">Checkout</a>
+            </li>
+
+            {{#if loggedIn}}
 
     <li>
-    <a href="/register">Register</a>
+        <form action="/logout" method="POST">
+            <button type="submit" class="btn btn-primary">
+                Logout
+            </button>
+        </form>
     </li>
 
-            <li>
-                <a href="/cart" class="{{#if state.cart}}active{{/if}}">
+{{else}}
+
+    <li>
+    <a href="/login" class="btn btn-outline-dark">Login</a>
+</li>
+
+    <li>
+    <a href="/register" class="btn btn-dark">Register</a>
+</li>
+
+{{/if}}
+
+           <li class="nav-item">
+                <a href="/checkout" class="nav-link fw-semibold rounded-2 {{#if state.checkout}}active{{/if}}">
                     Cart (<span data-cart-count>0</span>)
                 </a>
             </li>
