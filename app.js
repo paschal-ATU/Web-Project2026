@@ -71,6 +71,13 @@ app.get('/contact', (req, res) => {
     res.send('Thank you for your message!');
 });
 
+app.get('/about', (req, res) => {
+    res.render('about', {
+        head: { title: 'About Us' },
+       state: { about: true }
+    });
+});
+
 
 // shop route - lists every product
 app.get('/shop', (req, res) => {

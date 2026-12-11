@@ -1,3 +1,14 @@
+:root {
+    --primary-color: rgb(165, 87, 31);
+    --secondary-color: SaddleBrown;
+    --background-color: #F5EBE0;
+    --white-color: white;
+    --text-color: #000000;
+    --brown-color: #5a3f33;
+    --heading-color: #915210;
+    --hover-color: rgb(129, 73, 33);
+}
+
 html,
 body {
     width: 100%;
@@ -20,33 +31,32 @@ nav ul {
 
 nav li {
     display: inline;
-
 }
 
 .active {
-    color: white;
+    color: var(--white-color);
     background-color: rgb(182, 104, 48);
     padding: 0.5em;
 }
 
 nav ul li a:hover {
-    color: white;
+    color: var(--white-color);
     background-color: rgb(146, 99, 63);
 }
 
 p {
-    color: rgb(0, 0, 0);
+    color: var(--text-color);
 }
 
 .product-price p {
-    color: SaddleBrown;
+    color: var(--secondary-color);
     font-size: 18px;
     font-weight: bold;
 }
 
 .add-to-cart button {
-    background-color: rgb(165, 87, 31);
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     padding: 12px 25px;
     border-radius: 8px;
     text-decoration: none;
@@ -58,31 +68,32 @@ p {
     background-color: #3b2c25;
 }
 
-.product-category p{
-    color: SaddleBrown;
+.product-category p {
+    color: var(--secondary-color);
     font-size: 16px;
     font-weight: bold;
 }
 
-.product-category h2{
-    color: SaddleBrown;
+.product-category h2 {
+    color: var(--secondary-color);
     font-size: 16px;
     font-weight: bold;
 }
 
-.product-name h1{
-    color: SaddleBrown;
+.product-name h1 {
+    color: var(--secondary-color);
     font-size: 30px;
     font-weight: bold;
     margin-bottom: 10px;
 }
 
-.product-name h2{
-    color: SaddleBrown;
+.product-name h2 {
+    color: var(--secondary-color);
     font-size: 30px;
     font-weight: bold;
     margin-bottom: 10px;
 }
+
 .product-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -93,9 +104,8 @@ p {
     border: 1px solid #ccc;
     padding: 1rem;
     text-align: center;
-   background-color: #F5EBE0;
+    background-color: var(--background-color);
     border-radius: 8px;
-
 }
 
 .card img {
@@ -104,24 +114,20 @@ p {
     object-fit: cover;
 }
 
-.product-grid.card img{
+.product-grid.card img {
     width: 100%;
     height: 200px;
     object-fit: cover;
     border-radius: 8px;
 }
 
-
 header {
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: #F5EBE0;
+    background-color: var(--background-color);
     padding: 15px;
     border-radius: 10px;
-  
-
 }
 
 .hero {
@@ -131,71 +137,66 @@ header {
     gap: 150px;
     text-align: center;
     margin-left: 80px;
-   
 }
 
 .hero-text .btn {
     display: inline-block;
-    background-color: rgb(165, 87, 31);
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     padding: 12px 25px;
     border-radius: 8px;
     text-decoration: none;
 }
 
-.hero img{
+.hero img {
     max-width: 100%;
     margin-top: 20px;
     border-radius: 10px;
 }
 
-.hero-text p{
+.hero-text p {
     flex: 1;
-    color: #5a3f33;
+    color: var(--brown-color);
     font-size: 18px;
-
 }
+
 .hero-text h1 {
     font-size: 35px;
     margin-bottom: 1rem;
-    color: #915210;
+    color: var(--heading-color);
 }
 
 .hero-text .btn:hover {
-    background-color: #5a3f33;
+    background-color: var(--brown-color);
 }
 
 /* Footer styles */
 footer {
-  background-color: rgb(165, 87, 31);
-  text-align: center;
-  padding: 7px;
-  
+    background-color: var(--primary-color);
+    text-align: center;
+    padding: 7px;
 }
 
 footer p {
-  color: white;
-  margin: 0;
+    color: var(--white-color);
+    margin: 0;
 }
 
 .specials h2 {
-  gap: 30px;
-  text-align: center;
-  padding: 12px;
-  border-radius: 8px;
-  color:rgb(165, 87, 31);
-  justify-content: center;
-  
+    gap: 30px;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+    color: var(--primary-color);
+    justify-content: center;
 }
-
 
 .Specials-grid {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
 }
-
 
 .Specials-item {
     width: 30%;
@@ -212,18 +213,17 @@ footer p {
 
 .Specials-item h3 {
     margin-top: 10px;
-    color: rgb(165, 87, 31);
+    color: var(--primary-color);
 }
 
 .Specials-item p {
-    color: #5a3f33;
+    color: var(--brown-color);
     font-size: 16px;
 }
 
 .about-hero {
     display: flex;
     flex-direction: row;
-
 }
 
 .about-hero img {
@@ -236,7 +236,7 @@ footer p {
 .about-hero p {
     font-size: 16px;
     margin-bottom: 1rem;
-    color: #000000;
+    color: var(--text-color);
     font-family: 'Arial', sans-serif;
 }
 
@@ -250,86 +250,90 @@ footer p {
 }
 
 .contact-heading {
-    color: SaddleBrown;
+    color: var(--secondary-color);
     font-size: 35px;
     font-weight: bold;
 }
 
 .contact-btn-primary {
     display: inline-block;
-    background-color: rgb(165, 87, 31);
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     padding: 12px 50px;
     border-radius: 8px;
     text-decoration: none;
 }
 
 .contact-btn-primary:hover {
-    background-color: rgb(129, 73, 33);
-    color: white;
+    background-color: var(--hover-color);
+    color: var(--white-color);
 }
 
-.checkout-btn-primary{
+.checkout-btn-primary {
     display: inline-block;
-    background-color: rgb(165, 87, 31);
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     padding: 12px 50px;
     border-radius: 8px;
     text-decoration: none;
 }
 
 .checkout-btn-primary:hover {
-    background-color: rgb(129, 73, 33);
-    color: white;
+    background-color: var(--hover-color);
+    color: var(--white-color);
 }
 
-.login-btn{
+.login-btn {
     display: inline-block;
-    background-color: rgb(165, 87, 31);
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     padding: 12px 50px;
     border-radius: 8px;
     text-decoration: none;
 }
 
 .login-btn:hover {
-    background-color: rgb(129, 73, 33);
-    color: white;
+    background-color: var(--hover-color);
+    color: var(--white-color);
 }
 
-.register-btn{
+.register-btn {
     display: inline-block;
-    background-color: rgb(165, 87, 31);
-    color: white;
+    background-color: rgb(125, 65, 21);
+    color: var(--white-color);
     padding: 12px 50px;
     border-radius: 8px;
     text-decoration: none;
 }
 
 .register-btn:hover {
-    background-color: rgb(129, 73, 33);
-    color: white;
+    background-color: var(--hover-color);
+    color: var(--white-color);
 }
-
-
 
 .about-text .btn {
     display: inline-block;
-    background-color: rgb(165, 87, 31);
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     padding: 12px 50px;
     border-radius: 8px;
     text-decoration: none;
 }
+
 .about-text .btn:hover {
-    background-color: #5a3f33;
+    background-color: var(--brown-color);
 }
 
 .about-hero h2 {
     font-size: 25px;
     margin-bottom: 1rem;
-    color: #915210;
+    color: var(--heading-color);
     font-family: 'Arial', sans-serif;
+}
+
+.about-text h1 {
+    color: var(--heading-color);
+    font-weight: bold;
 }
 
 @media screen and (max-width: 768px) {
@@ -361,10 +365,6 @@ footer p {
         width: 100%;
     }
 
-    .about-hero {
-        flex-direction: column;
-    }
-
     .product-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -373,9 +373,3 @@ footer p {
         width: 100% !important;
     }
 }
-
-
-
-
-
-
